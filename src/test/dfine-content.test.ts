@@ -1,0 +1,3 @@
+import { describe, it, expect } from 'vitest';
+import { filterProjects, projects } from '@/components/dfine-content';
+describe('Portfolio categories',()=>{it('shows all illustrative references in Todos',()=>{expect(filterProjects('Todos')).toHaveLength(2)});it('shows only residential references',()=>{expect(filterProjects('Residencial').map(p=>p.id)).toEqual(['residencial'])});it('shows only construction references',()=>{expect(filterProjects('Construção').map(p=>p.id)).toEqual(['obra'])});it('handles unknown categories as all references',()=>{expect(filterProjects('desconhecida')).toEqual(projects)})});
