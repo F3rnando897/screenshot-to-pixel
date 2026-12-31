@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { SiteHeader, SiteFooter } from "../components/dfine-layout";
+import { ScrollReveal } from "../components/scroll-reveal";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -130,6 +131,7 @@ function RootComponent() {
       <SiteHeader />
       <main id="conteudo"><Outlet /></main>
       <SiteFooter />
+      <ScrollReveal />
     </QueryClientProvider>
   );
 }
