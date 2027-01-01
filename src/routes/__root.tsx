@@ -11,7 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { SiteHeader, SiteFooter } from "../components/dfine-layout";
+import { SiteHeader, SiteFooter } from "../components/define-layout";
 import { ScrollReveal } from "../components/scroll-reveal";
 import { WhatsAppFloat } from "../components/whatsapp-float";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -84,11 +84,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Construtora Dfine" },
-      { name: "description", content: "Construtora Dfine Engenharia Civil — ideias e novos espaços." },
-      { name: "author", content: "Construtora Dfine" },
-      { property: "og:title", content: "Construtora Dfine" },
-      { property: "og:description", content: "Construtora Dfine Engenharia Civil — ideias e novos espaços." },
+      { title: "Construtora Define" },
+      { name: "description", content: "Construtora Define Engenharia Civil — ideias e novos espaços." },
+      { name: "author", content: "Construtora Define" },
+      { property: "og:title", content: "Construtora Define" },
+      { property: "og:description", content: "Construtora Define Engenharia Civil — ideias e novos espaços." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
 

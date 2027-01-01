@@ -14,7 +14,7 @@ export const services = [
   id: 'regularizacao',
   title: 'Regularização de imóveis',
   description: 'Suporte técnico e burocrático para deixar seu imóvel em conformidade com as exigências legais.',
-  detail: 'A Dfine cuida das etapas técnicas e dos trâmites necessários para a regularização de imóveis, do diagnóstico inicial à orientação para atualização dos registros.',
+  detail: 'A Define cuida das etapas técnicas e dos trâmites necessários para a regularização de imóveis, do diagnóstico inicial à orientação para atualização dos registros.',
   points: [
    'Diagnóstico inicial e análise da situação atual do imóvel',
    'Levantamento e conferência da documentação necessária',
@@ -67,7 +67,7 @@ export const services = [
   id: 'obras',
   title: 'Obras e reformas',
   description: 'Administração, gestão, construções novas e reformas.',
-  detail: 'A Dfine apresenta atuação em obras, administração e gestão, construções novas e reformas.',
+  detail: 'A Define apresenta atuação em obras, administração e gestão, construções novas e reformas.',
   points: ['Administração e gestão de obras', 'Construções novas', 'Reformas'],
  },
  {
@@ -110,5 +110,5 @@ export function filterProjects(category: string) {
 }
 
 export function pageHead(title: string, description: string) {
- return { meta: [{ title: `${title} | Construtora Dfine` }, { name: 'description', content: description }, { property: 'og:title', content: `${title} | Construtora Dfine` }, { property: 'og:description', content: description }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] };
+ return { meta: [{ title: `${title} | Construtora Define` }, { name: 'description', content: description }, { property: 'og:title', content: `${title} | Construtora Define` }, { property: 'og:description', content: description }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] };
 }
