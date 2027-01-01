@@ -26,7 +26,6 @@ export function LocationMap() {
   zoom: '16',
   language: 'pt-BR',
   region: 'BR',
-  solution_id: 'gmp_lovable_agentskills_v1',
  });
  const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(contact.address)}`;
 
