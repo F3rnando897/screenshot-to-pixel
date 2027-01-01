@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { SiteHeader, SiteFooter } from "../components/define-layout";
 import { WhatsAppFloat } from "../components/whatsapp-float";
+import { ScrollToTop } from "../components/scroll-to-top";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -131,6 +132,7 @@ function RootComponent() {
       <SiteHeader />
       <main id="conteudo"><Outlet /></main>
       <SiteFooter />
+      <ScrollToTop />
       <WhatsAppFloat />
     </QueryClientProvider>
   );
