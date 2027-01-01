@@ -6,6 +6,7 @@ export const photos = { residence: residence.url, construction: construction.url
 export const contact = {
  phone: '(15) 99817-0777',
  address: 'Avenida do Arrastão, 545 — Jardim Bonanza, Tietê — SP',
+ whatsappUrl: 'https://wa.me/5515998170777',
 };
 
 export const services = [
