@@ -15,3 +15,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.scroll-reveal{opacity:1;translate:none}}
 
 @media(max-width:800px){.whatsapp-float{right:18px;bottom:18px;width:54px;height:54px}}
+
+#lovable-badge {
+ display: none !important;
+} 
